@@ -897,8 +897,8 @@ const procrastinationResponses = {
       en: ['safety', 'patience', 'encouragement']
     },
     message: {
-      zh: '害怕做不好，其实是你对自己有要求。没关系，我们先不用做好，只用开始。把完美放在一边，我们先随便做一点点。',
-      en: 'undefined'
+      zh: '可以先挑件小事做，也可以歇会儿',
+      en: 'If you feel up to it, pick one small thing to do. It’s okay to take a break, too.'
     }
   },
   where: {
@@ -955,13 +955,13 @@ window.enterProcrastination = function(type) {
       ${renderBackButton('empathy')}
       
       <div class="procrastination-card">
-        <div class="procrastination-icon">💙</div>
+        <div class="procrastination-icon" aria-hidden="true" style="font-size:32px; margin-bottom:14px">◉▽◉</div>
         <p class="procrastination-message">${resp.message[lang]}</p>
         
         <div class="quick-response-actions">
-          <button class="btn btn-primary" onclick="navigate('priority')">${lang === 'zh' ? '现在找一件事做' : 'Pick one thing to do'}</button>
+          <button class="btn btn-secondary" onclick="navigate('priority')">${lang === 'zh' ? '找件小事做' : 'Find one small thing to do'}</button>
           <button class="btn btn-secondary" onclick="navigate('habits')">${lang === 'zh' ? '选个微习惯' : 'Pick a micro-habit'}</button>
-          <button class="btn btn-text" onclick="navigate('home')">${lang === 'zh' ? '先回首页' : 'Go home'}</button>
+          <button class="btn btn-secondary" onclick="navigate('home')">${lang === 'zh' ? '先回首页' : 'Go home'}</button>
         </div>
       </div>
     </div>
@@ -991,13 +991,13 @@ window.renderProcrastinationQuick = function(type) {
       ${renderBackButton('home')}
       
       <div class="procrastination-card">
-        <div class="procrastination-icon">💙</div>
+        <div class="procrastination-icon" aria-hidden="true" style="font-size:32px; margin-bottom:14px">◉▽◉</div>
         <p class="procrastination-message">${resp.message[lang]}</p>
         
         <div class="quick-response-actions">
-          <button class="btn btn-primary" onclick="navigate('priority')">${lang === 'zh' ? '现在找一件事做' : 'Pick one thing to do'}</button>
+          <button class="btn btn-secondary" onclick="navigate('priority')">${lang === 'zh' ? '找件小事做' : 'Find one small thing to do'}</button>
           <button class="btn btn-secondary" onclick="navigate('habits')">${lang === 'zh' ? '选个微习惯' : 'Pick a micro-habit'}</button>
-          <button class="btn btn-text" onclick="navigate('home')">${lang === 'zh' ? '先回首页' : 'Go home'}</button>
+          <button class="btn btn-secondary" onclick="navigate('home')">${lang === 'zh' ? '先回首页' : 'Go home'}</button>
         </div>
       </div>
     </div>
